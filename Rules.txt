@@ -1,0 +1,193 @@
+CSCI 156
+Midterm Exam
+
+=================================================
+                    Rules
+=================================================
+
+Title: The Final Hunter!
+
+Background: 
+   Monsters have always roamed these lands, but after years and years of hunting, only one remains!
+That is convenient because all but two Hunters have been slain by the monsters up until now. You are 	
+an orphan that was offered a position as a hunter due to your exceptional strength and reflexes. The other
+hunter left alive is Barrowflex, a born and raised hulk of a hunter whose mind has only one thought, "Destroy
+the monsters!". Now, it has come down to the very last monster, and whoever defeats him will gain all the glory
+that comes with the feat, as well as the title of "The Final Hunter". 
+
+Board: 
+
+
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+| M |   |   |   | C |   |   |   | C |   | C |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   | S |   |   | C |   | * |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   | * |   |   | C |   |   |   |   | C |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   | C |   |   |   | C |   | * | C |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+| B |   |   |   | C |   |   |   | C |   |   | P |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+
+Board Explanation:
+   The tile with the letter 'P' in it represents the player, who will start in that square. Each round, 
+the player can move one square directly up/down or left/right (not diagonal) in order to achieve objetives 
+and defeat the monster.
+   The tile with the letter 'B' in it represents Barrowflex, your opponent, who will also be able to move 
+around and take actions to defeat the monster.
+   The tile with the 'M' in it represents the spot where the monster starts at. He will move around during 
+the game, however, so the player should be careful not to engage with it until ready.
+   The tiles with the letter 'C' in them represent places the player can receive coins. Each C-tile contains
+a random amount of coins. The player should collect coins in order to purchase weapons and armor at the store.
+   The tile with the letter 'S' in it is the store. After collecting coins, the player can go there to purchase
+stronger weapons and armor to have a better chance of defeating the monster.
+   The tiles filled with '*' are safe spaces. If the monster gets close to you and you are not ready to engage, 
+just move to one of these squares to avoid an encounter.
+
+Strategy:
+   Once the game begins, the user will have an option menu to either move, display stats, save progress, or quit. 
+The player starts out with a very weak weapon and no armor, so the player will want to upgrade to stronger weapons 
+and armor by collecting coins and purchasing those items at the store. The stronger the weapons and armor, the better 
+the chances of not dying when engaging in combat with the monster. If the player waits too long, however, the AI 
+opponent, Barrowflex, might defeat the monster before you, which will result in the player losing. The player needs to 
+balance becoming stronger and waiting too long in order to win.
+
+Criteria for winning:
+   In order to win, the player must defeat the monster.
+   If the player dies or Barrowflex defeats the monster before the player does, then the player looses. 
+
+
+=================================================
+               Example Moves
+=================================================
+
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   | C |   |   |   | C |   | C |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   | M |   | S |   |   | C |   | * |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   | * |   |   | C |   |   |   |   | C |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   | C | B |   |   | C |   | * | C | P |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   | C |   |   |   | C |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+1 Move
+2 Display Stats
+3 Save progress
+4 Quit (Unsaved progress will be lost)
+
+-> 1
+
+*Clear display*
+
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   | C |   |   |   | C |   | C |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   | M |   | S |   |   | C |   | * |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   | * |   |   | C |   |   |   |   | C |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   | C | B |   |   | C |   | * | C | P |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   | C |   |   |   | C |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+Where would you like to move?
+"w" for forwards (up)
+"a" for left
+"s" for backwards (down)
+"d" for right
+Enter as a lowercase character: ___
+
+-> w
+
+*Clear display*
+
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   | C |   |   |   | C |   | C |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   | M |   | S |   |   | C |   | * |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   | * |   |   | C |   |   |   |   | C |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   | C | B |   |   | C |   | * | C | P |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   | C |   |   |   | C |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+You get 8 coins!!
+(Enter anything to continue)
+
+-> lksjdf;sdf
+
+*Clear display*
+
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   | C |   |   |   | C |   | C |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   | M | S |   |   | C |   | * |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   | * | B |   | C |   |   |   |   | P |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   | C |   |   |   | C |   | * | C |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   | C |   |   |   | C |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+*************************************************
+1 Move
+2 Display Stats
+3 Save progress
+4 Quit (Unsaved progress will be lost)
+
+-> 
+
+(And so on...)
